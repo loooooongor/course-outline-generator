@@ -3,7 +3,7 @@
 A [Skills](https://skills.sh) skill that analyzes uploaded STEAM / IT course presentation files (PPTX) and generates a structured course document in **Traditional Chinese (繁體中文)** with two parts:
 
 1. **課程簡介 (Course Introduction)** - fills 11 standard fields such as dates, time, venue, target audience, requirements, and splits materials/equipment between the training team and the school.
-2. **課程大綱 (Course Outline)** - organizes the slides into chapters (章), lessons (節), teaching content (內容), and materials/equipment (教材及設備), output as a Markdown table and a plain-text list.
+2. **課程大綱 (Course Outline)** - organizes the slides into chapters (章), lessons (節), teaching content (內容), and materials/equipment (教材及設備), output as a Markdown table.
 
 [![skills.sh](https://skills.sh/b/loooooongor/course-outline-generator)](https://skills.sh/loooooongor/course-outline-generator)
 
@@ -33,7 +33,7 @@ Fills the following fields from the uploaded slides:
 | Course materials (prepared by TURNED-E!) | 課程材料（由TURNED-E!預備） |
 | Course materials (prepared by the school) | 課程材料（由校方於課前預備） |
 
-If any field cannot be found in the uploaded files, the agent **asks the user** for it instead of guessing.
+Fields not found in the uploaded files are left blank (as placeholders) for manual fill-in.
 
 ### Part 2 - 課程大綱 (Course Outline)
 
@@ -42,7 +42,7 @@ If any field cannot be found in the uploaded files, the agent **asks the user** 
 - Summarizes teaching content in 80-150 characters (內容)
 - Lists materials & equipment, split between **團隊提供 (team-provided)** and **學校提供 (school-provided)**
 
-Output formats: a Markdown table and a plain-text list (for Word/Excel).
+Output format: a Markdown table.
 
 ## Usage
 
