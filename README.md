@@ -40,7 +40,7 @@ Fields not found in the uploaded files are left blank (as placeholders) for manu
 
 - Groups lessons into logical chapters (章)
 - Maps topics to specific lessons (節)
-- Summarizes teaching content in 80-150 characters (內容)
+- Structures teaching content (內容) into three sections - 學習目標 (learning objectives), 課堂內容 (class content, step-by-step bulleted actions), and 學習成果 (learning outcomes) - using dash-style bullet points
 - Lists materials & equipment, split between **團隊提供 (team-provided)** and **學校提供 (school-provided)**
 
 Output format: a Markdown table.
