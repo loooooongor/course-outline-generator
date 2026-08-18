@@ -1,9 +1,10 @@
 # course-outline-generator
 
-A [Skills](https://skills.sh) skill that analyzes uploaded STEAM / IT course presentation files (PPTX) and generates a structured course document in **Traditional Chinese (繁體中文)** with two parts:
+A [Skills](https://skills.sh) skill that analyzes uploaded STEAM / IT course presentation files (PPTX) and generates a structured course document in **Traditional Chinese (繁體中文)** with three parts:
 
 1. **課程簡介 (Course Introduction)** - fills 11 standard fields such as dates, time, venue, target audience, requirements, and splits materials/equipment between the training team and the school.
 2. **課程大綱 (Course Outline)** - organizes the slides into chapters (章), lessons (節), teaching content (內容), and materials/equipment (教材及設備), output as a Markdown table.
+3. **交付成果 (Deliverables)** - lists project deliverables (教學服務、課程營運、教學簡報、導師教學團隊、器材) in a Markdown table with quantity placeholders, plus a note on teaching-aid (教具) delivery.
 
 [![skills.sh](https://skills.sh/b/loooooongor/course-outline-generator)](https://skills.sh/loooooongor/course-outline-generator)
 
@@ -43,6 +44,20 @@ Fields not found in the uploaded files are left blank (as placeholders) for manu
 - Lists materials & equipment, split between **團隊提供 (team-provided)** and **學校提供 (school-provided)**
 
 Output format: a Markdown table.
+
+### Part 3 - 交付成果 (Deliverables)
+
+Outputs a deliverables table (項目內容 / 數量) covering teaching services (教學服務), course operations (課程營運), teaching slides (教學簡報), teaching team (導師教學團隊), and equipment (器材), followed by a note about teaching-aid (教具) delivery.
+
+| 項目內容 | 數量 |
+| :--- | :--- |
+| 教學服務 | |
+| 課程營運 | （留空） |
+| • 教學簡報 | （留空） |
+| • 導師教學團隊 | （留空） |
+| • 器材 | （留空） |
+
+備註：教具與材料將會在課程前運送到學校進行預備及儲存。學校需要協助進行教具材料管理。
 
 ## Usage
 
