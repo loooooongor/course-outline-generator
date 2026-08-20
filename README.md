@@ -49,6 +49,8 @@ Output format: a Markdown table.
 
 Outputs a deliverables table (項目內容 / 數量) covering teaching services (教學服務), course operations (課程營運), teaching slides (教學簡報), teaching team (導師教學團隊), and equipment (器材), followed by a note about teaching-aid (教具) delivery.
 
+The table follows this standard framework but is **flexible**: rows may be added or removed to match the actual course slides/materials provided (e.g., extra equipment, teaching aids, or material packs). Quantities are filled in when derivable from the slides, otherwise left as placeholders for manual entry.
+
 | 項目內容 | 數量 |
 | :--- | :--- |
 | 教學服務 | |
